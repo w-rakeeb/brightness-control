@@ -1,0 +1,21 @@
+name: Build
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+    branches: [main]
+  workflow_dispatch:
+
+jobs:
+  windows:
+    runs-on: windows-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: microsoft/setup-msbuild@v2
+      - name: Build portable executable
+        run: msbuild src\BrightnessControl\BrightnessControl.csproj /restore /p:Configuration=Release /p:Platform=AnyCPU
+      - uses: actions/upload-artifact@v4
+        with:
+          name: BrightnessControl-windows
+          path: src\BrightnessControl\bin\Release\net48\BrightnessControl.exe
