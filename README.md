@@ -6,6 +6,16 @@
 
 <p align="center">A compact Windows app for controlling multiple monitors independently through DDC/CI.</p>
 
+## Screenshots
+
+### Multi-monitor controls
+
+![Brightness Control showing independent controls for two monitors](docs/images/brightness-control-main.jpg)
+
+### Default and startup settings
+
+![Brightness Control settings for saved defaults, startup reset, and factory reset](docs/images/brightness-control-settings.jpg)
+
 ## Features
 
 - Automatically detects connected physical monitors.
