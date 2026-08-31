@@ -6,6 +6,12 @@
 
 <p align="center">A compact Windows app for controlling multiple monitors independently through DDC/CI.</p>
 
+<p align="center">
+  <a href="https://brightness-control-ten.vercel.app"><strong>Website</strong></a>
+  ·
+  <a href="../../releases/latest"><strong>Download</strong></a>
+</p>
+
 ## Screenshots
 
 ### Multi-monitor controls

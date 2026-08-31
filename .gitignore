@@ -7,3 +7,10 @@ obj/
 *.cache
 Thumbs.db
 .DS_Store
+/.vercel/
+website/.next/
+website/node_modules/
+website/.vercel/
+website/.env*.local
+
+.vercel
